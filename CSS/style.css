@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: radial-gradient(circle at top, #2d1b69, #0b061f 70%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+    color: #eae6ff;
+}
+.container {
+    width: 560px;
+    background: rgba(20, 15, 45, 0.95);
+    padding: 28px;
+    border-radius: 18px;
+    box-shadow: 0 0 25px rgba(157, 78, 221, 0.35),
+        0 25px 60px rgba(0, 0, 0, 0.6);
+}
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #c77dff;
+}
+
+input {
+    width: 100%;
+    padding: 11px 12px;
+    margin: 8px 0;
+    background: #181332;
+    border: 1px solid #3a2b6f;
+    border-radius: 12px;
+    color: #fff;
+}
+
+input::placeholder {
+    color: #a79ad9;
+}
+
+input:focus {
+    outline: none;
+    border-color: #9d4edd;
+    box-shadow: 0 0 10px rgba(157, 78, 221, 0.7);
+}
+
+button {
+    width: 100%;
+    padding: 11px;
+    margin-top: 10px;
+    background: linear-gradient(135deg, #9d4edd, #7b2cbf);
+    border: none;
+    border-radius: 14px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(157, 78, 221, 0.55);
+}
+
+ul {
+    list-style: none;
+    margin-top: 22px;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    background: linear-gradient(135deg, #1a143a, #221b52);
+    padding: 12px 16px;
+    margin-bottom: 12px;
+    border-radius: 14px;
+    border: 1px solid #2f2366;
+}
+
+li span {
+    flex: 1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+}
+
+.actions button {
+    width: auto;
+    padding: 6px 12px;
+    font-size: 12px;
+    border-radius: 10px;
+    margin: 0;
+}
+
+.edit {
+    background: linear-gradient(135deg, #5f55e6, #7b2cbf);
+}
+
+.delete {
+    background: linear-gradient(135deg, #ff4d6d, #c9184a);
+}
+
+#search {
+    margin-bottom: 14px;
+}
